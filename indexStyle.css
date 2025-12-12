@@ -14,15 +14,18 @@ body{
 
 /*Header*/
 header {
-  padding: 60px;
-  text-align: center;
+  padding: 10px;
   background-image: url("img/Hero.png");
   background-position: center;
-  color: white;
-}
+  text-align: center;
+  color: lightgoldenrodyellow;
+  }
 
-titel{
-	
+#welcoming {
+	border: solid;
+	border-width: thick;
+	border-color: orangered;
+	background-color: orangered;
 }
 
 /*Top navigation bar*/
