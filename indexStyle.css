@@ -21,6 +21,7 @@ header {
   color: lightgoldenrodyellow;
   }
 
+/*Border around welcome text*/
 #welcoming {
 	border: solid;
 	border-width: thick;
