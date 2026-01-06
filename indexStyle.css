@@ -3,7 +3,7 @@
 
 /*Changes the color to red, when its on the wrong scaling*/
 body{
-	background-color:black; 
+	background-color: #47A08E; 
 }
 
 /*Changes the font of my choosing*/
@@ -49,19 +49,15 @@ header {
   color: #1BF5C9;
 }
 
+#homebar {
+	background-color: #804540;
+}
+
 /* Column container */
 .container {  
   display: flex;
   flex-wrap: wrap;
 }
-
-/* Sidebar/left column */
-.side {
-  flex: 30%;
-  background-color: #47A08E;
-  padding: 20px;
-}
-
 
 /* Text box */
 .textbox {
@@ -77,6 +73,7 @@ header {
 img {
 	max-width: 100%;
 	height: auto;
+	margin: auto;
 }
 
 /* Footer */
@@ -84,6 +81,19 @@ footer {
   padding: 20px;
   text-align: center;
   background: #F5541A;
+}
+
+.footer-content {
+	width: 33.3%;
+	list-style: none;
+}
+
+.list {
+	list-style: none;
+}
+
+a {
+	text-decoration: none;
 }
 
 /*Changes the color to green, when its on the right scaling*/
